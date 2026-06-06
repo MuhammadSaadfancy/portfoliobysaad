@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Saad | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {font-family: 'Poppins', sans-serif;}
+    body {scroll-behavior: smooth;}
+    nav {background: rgba(0, 0, 0, 0.8);}
+    nav a.nav-link {color: #f7931e !important; font-weight: 500;}
+    nav a.nav-link:hover {text-decoration: underline;}
+     header h1 {  color:  #dceafb; }
+    header {
+      height: 100vh;
+      background: url('https://images.pexels.com/photos/943096/pexels-photo-943096.jpeg') no-repeat center center/cover;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+      .highlight-x {
+  color:  #f7931e; 
+}
+    header h1 {font-size: 3rem; font-weight: 700;}
+    header p {font-size: 1.2rem;}
+    section {padding: 80px 0;}
+    .skills .progress {height: 25px;}
+    .skills .progress-bar {background-color: #0d6efd;}
+    footer {
+      background: rgba(0, 0, 0, 0.8);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    /* Contact Form Styling */
+    .contact-form input, .contact-form textarea {
+      margin-bottom: 15px;
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .project-card img {
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    @media (max-width: 768px) {
+      header h1 {font-size: 2rem;}
+      section {padding: 50px 20px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+    <h1 style="color: #dceafb;">My<span class="highlight-x">Portfolio</span></h1>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <div>
+      <h1>Hello, I'm <span style="color:#ffc107;">Muhammad Saad</span></h1>
+       <p>Web Developer | ASP.NET | C# | SQL | Angular</p>
+      <a href="#contact" class="btn btn-warning mt-3">Hire Me</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="bg-light text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">About Me</h2>
+      <p class="lead mx-auto" style="max-width: 700px;">
+I am a passionate and dedicated software developer with hands-on experience in both front-end and back-end technologies, including HTML, CSS, JavaScript, Angular, ASP.NET, and SQL Server. I specialize in building responsive, user-friendly, and scalable web applications with clean and maintainable code. I enjoy solving real-world problems through technology and continuously strive to improve my skills by working on practical projects and modern development practices.
+
+     
+      </p>
+       <a href="./Saad portfolio resume.pdf" class="btn btn-warning mt-3">Resume</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">My Skills</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <h6>HTML / CSS</h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 95%">95%</div></div>
+          <h6>Bootstrap / Responsive Design</h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 90%">80%</div></div>
+          <h6>JavaScript / Angular</h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 85%">70%</div></div>
+        </div>
+        <div class="col-md-6">
+          <h6>ASP.Net / C# </h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 88%">75%</div></div>
+          <h6>MySQL / Database</h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 90%">70%</div></div>
+          <h6>GitHub / Office Automation</h6>
+          <div class="progress mb-3"><div class="progress-bar" style="width: 80%">80%</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Projects</h2>
+    <div class="row g-4">
+
+  <!-- .NET Project -->
+  <div class="col-md-4">
+    <div class="card project-card shadow-sm">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuWgrJK8MQSwx2CySrbpbMg-RAv0vWzpJWSg&s" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Online Book Store Management System</h5>
+        <p class="card-text">
+          ASP.NET MVC-based web application Online Book Store with Admin Panel, Order Management, Product CRUD, and SQL Server Integration.
+        </p>
+        <a href="https://github.com/MuhammadSaadfancy/bookstore" class="btn btn-primary btn-sm" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Angular Project -->
+  <div class="col-md-4">
+    <div class="card project-card shadow-sm">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="">
+      <div class="card-body">
+      <h5 class="card-title">Todo & Weather App</h5>
+      <br>
+      <p class="card-text">
+       Angular-based app featuring todo management, combining task management live weather forecasts, and dynamic city search.
+      </p>
+        <a href="https://todoweather.web.app" class="btn btn-primary btn-sm" target="_blank">View</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ERP Project -->
+  <div class="col-md-4">
+    <div class="card project-card shadow-sm">
+      <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">Garment ERP System</h5>
+        <p class="card-text">
+         ASP.NET MVC-based web ERP for garment manufacturing including modules for fabric, cutting, CMT, Payment handling Balance update aprty wise ,and reporting.
+        </p>
+        <a href="https://github.com/MuhammadSaadfancy/kurtamanufacture" class="btn btn-primary btn-sm" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Contact Me</h2>
+      <form class="contact-form mx-auto" style="max-width: 600px;" id="contactForm">
+        <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+        <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+        <textarea class="form-control" id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        <p id="formMsg" class="mt-3 fw-bold"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Muhammad Saad | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Contact form functionality
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const formMsg = document.getElementById("formMsg");
+
+      if (name && email && message) {
+        formMsg.style.color = "green";
+        formMsg.textContent = "Thank you, " + name + "! Your message has been sent successfully.";
+        document.getElementById("contactForm").reset();
+      } else {
+        formMsg.style.color = "red";
+        formMsg.textContent = "Please fill in all fields correctly.";
+      }
+    });
+  </script>
+</body>
+</html>
